@@ -1,0 +1,19 @@
+{
+  "start": "2026-01-01T08:00:00Z",
+  "end": "2026-12-16T08:00:00Z",
+  "timeZone": "America/Los_Angeles",
+  "workiq": "workiq",
+  "series": {
+    "hf": {
+      "name": "Hack & Furious",
+      "thread": "19:meeting_XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX@thread.v2",
+      "meeting": { "day": "Tue", "from": 10, "to": 12 }
+    },
+    "cc": {
+      "name": "Community Call",
+      "thread": "19:meeting_YYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYYY@thread.v2",
+      "meeting": { "day": "Fri", "from": 8, "to": 10 }
+    }
+  },
+  "organizerUserId": "00000000-0000-0000-0000-000000000000"
+}

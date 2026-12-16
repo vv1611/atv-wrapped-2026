@@ -1,0 +1,12 @@
+{
+  "name": "atv-wrapped-2026",
+  "private": true,
+  "description": "All the Vibes 2026 in numbers: a stats-only Wrapped plus a live-call companion.",
+  "scripts": {
+    "pull": "node scripts/pull.cjs",
+    "analyze": "node scripts/analyze.cjs",
+    "build": "node scripts/build.cjs",
+    "render": "node scripts/render.cjs",
+    "check": "node scripts/check-companion.cjs"
+  }
+}

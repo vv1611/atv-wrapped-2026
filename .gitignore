@@ -1,0 +1,6 @@
+# Raw Teams exports: names, user IDs and message text. Never commit.
+data/raw/
+config.json
+node_modules/
+renders/
+*.log
